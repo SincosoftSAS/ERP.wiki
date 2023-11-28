@@ -32,7 +32,7 @@ Una vez configurado, en el siguiente inicio de sesión de cada usuario:
 - **Configuración del doble factor:**
   Al usuario se le presentará un código QR para configurar una aplicación de seguridad o se le enviará a su correo electrónico. Este código permitirá vincular una aplicación de autenticación (como Microsoft Authenticator o Google Authenticator) o el envío del código por correo.
 
-<img width="501" alt="image" src="https://github.com/SincosoftSAS/ERP/assets/8683570/c9a6c1a6-ffb0-4ce8-a1c1-eccf95a983fc">
+<img width="600" alt="image" src="https://github.com/SincosoftSAS/ERP/assets/8683570/c9a6c1a6-ffb0-4ce8-a1c1-eccf95a983fc">
 
 - **Solicitud del código en el inicio de sesión:**
   En cada inicio de sesión posterior, se solicitará al usuario que ingrese el código generado por la aplicación de seguridad configurada o el código recibido en el correo electrónico.
