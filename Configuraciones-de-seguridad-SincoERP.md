@@ -1,4 +1,4 @@
-# Configuración de doble factor de autenticación
+# Doble factor de autenticación
 
 **Resumen del proceso y la importancia del doble factor de autenticación en SincoERP:**
 
